@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
   <title>Hispania · Control de Efectivo</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9Ijk2IiBmaWxsPSIjMGI1ZWE4Ii8+PHBhdGggZD0iTTAgMzgwIFExMzAgMzMwIDI1NiAzODAgVDUxMiAzODAgVjUxMiBIMFoiIGZpbGw9IiMwODQ2N2QiLz48cmVjdCB4PSI2NiIgeT0iMTU2IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMCIgcng9IjIyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwYjJlNTAiIHN0cm9rZS13aWR0aD0iMTAiLz48Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjYwIiBmaWxsPSIjMGI1ZWE4Ii8+PHRleHQgeD0iMjU2IiB5PSIyODUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI4MCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+4oKsPC90ZXh0PjxwYXRoIGQ9Ik05NiAxOTBoNzBNMzQ2IDMyMmg3MCIgc3Ryb2tlPSIjMGI1ZWE4IiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4K">
+  <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9Ijk2IiBmaWxsPSIjMGI1ZWE4Ii8+PHBhdGggZD0iTTAgMzgwIFExMzAgMzMwIDI1NiAzODAgVDUxMiAzODAgVjUxMiBIMFoiIGZpbGw9IiMwODQ2N2QiLz48cmVjdCB4PSI2NiIgeT0iMTU2IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMCIgcng9IjIyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwYjJlNTAiIHN0cm9rZS13aWR0aD0iMTAiLz48Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjYwIiBmaWxsPSIjMGI1ZWE4Ii8+PHRleHQgeD0iMjU2IiB5PSIyODUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI4MCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+4oKsPC90ZXh0PjxwYXRoIGQ9Ik05NiAxOTBoNzBNMzQ2IDMyMmg3MCIgc3Ryb2tlPSIjMGI1ZWE4IiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4K">
   <meta name="theme-color" content="#1a7a4a">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -197,13 +199,13 @@
 <script>
 // ── FIREBASE AUTH (solo para obtener token, esta app usa REST, no el SDK) ──
 var FIREBASE_CONFIG = {
-  apiKey:            "AIzaSyAe-tprzn4hwRpHMSfhZGjdyrpGEC6kCAY",
-  authDomain:        "hispania-equipo.firebaseapp.com",
-  databaseURL:       "https://hispania-equipo-default-rtdb.europe-west1.firebasedatabase.app",
-  projectId:         "hispania-equipo",
-  storageBucket:     "hispania-equipo.firebasestorage.app",
-  messagingSenderId: "90000881593",
-  appId:             "1:90000881593:web:841a98b5c30bf187eda868"
+  apiKey:            "AIzaSyAR3evaUDLocoqyL8c0L6K8-h3dx16RzRE",
+  authDomain:        "efectivo-hispania.firebaseapp.com",
+  databaseURL:       "https://efectivo-hispania-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId:         "efectivo-hispania",
+  storageBucket:     "efectivo-hispania.firebasestorage.app",
+  messagingSenderId: "591434902537",
+  appId:             "1:591434902537:web:4f961ea47915c740909cd8"
 };
 var AUTH_TOKEN = null;
 firebase.initializeApp(FIREBASE_CONFIG);
@@ -222,7 +224,7 @@ firebase.auth().signInAnonymously().catch(function(e){
 });
 
 // ── FIREBASE CONFIG ───────────────────────────────────────────────
-var FIREBASE_URL = 'https://hispania-equipo-default-rtdb.europe-west1.firebasedatabase.app/efectivo.json';
+var FIREBASE_URL = 'https://efectivo-hispania-default-rtdb.europe-west1.firebasedatabase.app/efectivo.json';
 function authedUrl() {
   return FIREBASE_URL + (AUTH_TOKEN ? '?auth=' + AUTH_TOKEN : '');
 }
